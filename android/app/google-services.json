@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "244155108435",
+    "project_id": "flingcall",
+    "storage_bucket": "flingcall.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244155108435:android:f53109733e7d42acc68aa6",
+        "android_client_info": {
+          "package_name": "com.FlingCall.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGHIu-KlkzN8XgfsvIKv8vACBlqgi9mXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244155108435:android:78237969716656e0c68aa6",
+        "android_client_info": {
+          "package_name": "com.flingcall_host.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGHIu-KlkzN8XgfsvIKv8vACBlqgi9mXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
